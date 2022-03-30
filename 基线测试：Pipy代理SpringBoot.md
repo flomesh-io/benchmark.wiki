@@ -1,7 +1,3 @@
----
-BENCHMARK : Pipy代理SpringBoot
----
-
 # 基线测试：Pipy代理SpringBoot REST服务
 
 在这个测试里，我们使用Pipy作为SpringBoot REST服务的代理。我们采用最简单的sidecar proxy模式，也就是proxy(pipy)和upstream(SpringBoot)采用1:1部署，之间通过localhost通信。
