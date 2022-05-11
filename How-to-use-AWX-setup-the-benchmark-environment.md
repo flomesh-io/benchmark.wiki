@@ -62,3 +62,7 @@ will get job id in the return value
   ...
 }
 ```
+
+### AWX API reference
+
+https://docs.ansible.com/ansible-tower/latest/html/towerapi/api_ref.html
