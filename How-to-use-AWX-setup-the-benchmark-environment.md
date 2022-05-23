@@ -38,10 +38,11 @@ curl -u username:password \
     -d @extra_vars.json
 ```
 
-set ansible extra vars in the JSON format
+set ansible extra vars in the JSON format, if you want to deploy the proxy only, set `limit` to the proxy IP and the pipy repo ip.
 
 ```json
 {
+        "limit": "192.168.1.1,192.168.1.2",
         "extra_vars": {
                 "os": "generic_linux",
                 "arch": "loongarch64",
